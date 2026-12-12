@@ -2,6 +2,7 @@
 
 ```bash
 brew tap kustomape/tap git@github.com:KustomApe/homebrew-tap.git
+brew trust kustomape/tap
 brew install p4inter
 ```
 
