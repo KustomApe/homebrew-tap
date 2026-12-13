@@ -1,6 +1,6 @@
 cask "net4nalyzer" do
-  version "0.2.0"
-  sha256 "54a114ca469403cbc4dd754b3ed203938b274b568a572dcef49c74b4eb534436"
+  version "0.2.1"
+  sha256 "2b633e97b140bf3cfc9561bbabfa2f94e1d430b1ae37f02542b7bbfeb2e08a7b"
 
   url "https://github.com/KustomApe/net4nalyzer/releases/download/v#{version}/Net4nalyzer-macos-arm64.zip"
   name "Net4nalyzer"
