@@ -1,6 +1,6 @@
 cask "key4dsp" do
-  version "0.2.0"
-  sha256 "915572c9b1f371cac98aa4513d6a81b17ffcf25fab529ceabee1eef841049be0"
+  version "0.2.1"
+  sha256 "43b76ea7e20a78b76a248abd659e9a6f768eb58b0baf397e97e49590bb249af8"
 
   url "https://github.com/KustomApe/key4DSP/releases/download/v#{version}/key4DSP-#{version}-macos.zip"
   name "key4DSP"
