@@ -2,8 +2,8 @@ class Net4nalyzer < Formula
   desc "Bandwidth, latency, Wi-Fi, LAN device and security analyzer for macOS"
   homepage "https://github.com/KustomApe/net4nalyzer"
   url "https://github.com/KustomApe/net4nalyzer.git",
-      tag:      "v0.2.0",
-      revision: "a650867549bf8d40e489792921aa0c763bd83f1f"
+      tag:      "v0.2.1",
+      revision: "46fe957c39ba0c2ad5e1e05fca1ebfdb7ccbaa23"
   head "https://github.com/KustomApe/net4nalyzer.git", branch: "master"
 
   depends_on "rust" => :build
