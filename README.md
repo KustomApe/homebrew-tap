@@ -4,6 +4,7 @@
 brew tap kustomape/tap
 brew trust kustomape/tap
 brew install p4inter
+brew install broadc4ster
 brew install --cask key4dsp
 brew install --cask net4nalyzer
 ```
@@ -11,6 +12,7 @@ brew install --cask net4nalyzer
 | Formula | 説明 |
 |---|---|
 | `p4inter` | ペンタブ対応の画面注釈ツール（macOS） |
+| `broadc4ster` | YouTube / Twitch / Kick 同時配信スタジオ（macOS）。ffmpeg も自動でインストール |
 | `net4nalyzer` | ネットワーク・セキュリティ分析ツールのソースビルド（macOS）。Cask と同名なので `brew install --formula kustomape/tap/net4nalyzer` で指定 |
 
 | Cask | 説明 |
