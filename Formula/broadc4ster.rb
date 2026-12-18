@@ -2,8 +2,8 @@ class Broadc4ster < Formula
   desc "Multistreaming studio for YouTube, Twitch and Kick (macOS)"
   homepage "https://github.com/KustomApe/broadC4ster"
   url "https://github.com/KustomApe/broadC4ster.git",
-      tag:      "v0.3.1",
-      revision: "c8685a7f2bb21b2df2f20369e079686bb9ae4b30"
+      tag:      "v0.3.2",
+      revision: "68920df81410b9f008a35ac98444adf1aee85b5b"
   head "https://github.com/KustomApe/broadC4ster.git", branch: "master"
 
   depends_on "rust" => :build
