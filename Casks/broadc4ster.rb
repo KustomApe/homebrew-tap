@@ -1,6 +1,6 @@
 cask "broadc4ster" do
-  version "0.3.1"
-  sha256 "f6dfb3b7dc7e2ce34cf9a3b8abf8e67c51fae5e982e6bb6778856f4731b347fe"
+  version "0.3.2"
+  sha256 "d6c20608cfd81e10bd478aaebabf41c95328b86222b97e16ab82fc68e4fabe5f"
 
   url "https://github.com/KustomApe/broadC4ster/releases/download/v#{version}/BroadC4ster-macos-arm64.zip"
   name "BroadC4ster"
