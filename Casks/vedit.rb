@@ -1,6 +1,6 @@
 cask "vedit" do
-  version "0.1.0"
-  sha256 "3b4fbe5fe98a5e5f58dbeb07441800e5c67792731a26a2e8a1480b182060ef00"
+  version "0.2.0"
+  sha256 "be662597ddce437f43b2dca4ad200695a40008296170154fe690ac1c6424c23a"
 
   url "https://github.com/KustomApe/VEdit/releases/download/v#{version}/VEdit-#{version}.zip"
   name "VEdit"
@@ -27,6 +27,7 @@ cask "vedit" do
   uninstall quit: "com.kustomape.vedit"
 
   zap trash: [
+    "~/Library/Application Support/com.kustomape.vedit",
     "~/Library/Caches/com.kustomape.vedit",
     "~/Library/Preferences/com.kustomape.vedit.plist",
     "~/Library/Saved Application State/com.kustomape.vedit.savedState",
