@@ -1,6 +1,6 @@
 cask "vedit" do
-  version "0.2.7"
-  sha256 "a7126dd13b387adc1e940e21f70a942e6f2541f51319a9d7b4b678337d483f59"
+  version "0.2.8"
+  sha256 "8de8fef4a085ab92663a35bcdc304913b27ea8612fc14aa61cf66f86f9fd752f"
 
   url "https://github.com/KustomApe/VEdit/releases/download/v#{version}/VEdit-#{version}.zip"
   name "VEdit"
