@@ -1,6 +1,6 @@
 cask "vedit" do
-  version "0.2.10"
-  sha256 "433c6dd426758083f04c634148efdaea1ebc2a0ae0c26faa29b37dda6d773fee"
+  version "0.2.11"
+  sha256 "e173ce9b39cbadfc3ef2b5c241e8f8154c86ae06301ae56499d889e45556bd5e"
 
   url "https://github.com/KustomApe/VEdit/releases/download/v#{version}/VEdit-#{version}.zip"
   name "VEdit"
@@ -24,11 +24,14 @@ cask "vedit" do
         writable_base:  :appdir
   end
 
-  uninstall quit: "com.kustomape.vedit"
+  # 予約投稿のエージェント (アプリを閉じていても公開する) も止める
+  uninstall quit:      "com.kustomape.vedit",
+            launchctl: "com.kustomape.vedit.scheduled"
 
   zap trash: [
     "~/Library/Application Support/com.kustomape.vedit",
     "~/Library/Caches/com.kustomape.vedit",
+    "~/Library/LaunchAgents/com.kustomape.vedit.scheduled.plist",
     "~/Library/Preferences/com.kustomape.vedit.plist",
     "~/Library/Saved Application State/com.kustomape.vedit.savedState",
   ]
